@@ -1,0 +1,2 @@
+30 2 * * * /home/samad/csc4726-final-2312184/backup.sh sales184
+30 2 * * * /home/samad/csc4726-final-2312184/backup.sh hr184
